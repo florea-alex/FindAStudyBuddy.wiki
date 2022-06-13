@@ -22,8 +22,4 @@ Welcome to the FindAStudyBuddy wiki!
 - **Controllers:** contained the flow control logic for the application, and determined what response to send back to a user when a user makes a browser request
 
 
-Refactoring, Code Standards: pentru Refactoring: în [acest commit](https://github.com/CristianSimion5/mds-maps/commit/6e3ce7b4d5e83f28381d42f650cf65c11baab5d5) s-a creat o clasă de bază din care au fost extinse regiunile din București. Noua clasă a fost creată pentru că regiunile aveau mult cod comun. Pentru Code Standards am urmat [ghidul de la Google](https://google.github.io/styleguide/javaguide.html) (cu anumite modificări).
-Design Patterns: Aplicațiile Android sunt strâns legate de pattern-ul "Model-View-Controller". În cazul nostru am avut:
-Model - Clasa User
-View - Layout-ul Aplicației
-Control - Activitățile Aplicației
+**REFACTORING, CODE STANDARDS:** One of the refactoring steps we've done in our project was the transition from hosting the database and running the application locally to hosting the database and running the application online, using a service provided by Microsoft Azure. By using this step, the connection between the frontend and the backend was easier than usual and more effective, saving us more time. Moreover, the service mentioned above is an optimal solution (Azure blobs) for the data storage, especially for images which take a lot of space. This part of the project was achieved thanks to the following tutorials [1](https://www.youtube.com/watch?v=MP4zatl3jF8&t=312s) and [2](https://www.youtube.com/watch?v=9ZpMpf9dNDA&t=254s) which we have followed, and as well as the Microsoft documentation we have used [1](https://docs.microsoft.com/en-us/azure/storage/blobs/blob-upload-function-trigger?tabs=azure-portal) and [2](https://docs.microsoft.com/en-us/azure/app-service/quickstart-dotnetcore?tabs=net60&pivots=development-environment-vs).
