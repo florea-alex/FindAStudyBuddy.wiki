@@ -18,12 +18,6 @@ Welcome to the FindAStudyBuddy wiki!
 - Services: contained all the interfaces and implementation, also the component that resided on a Web server and provided information and services to other network applications
 - Controllers: contained the flow control logic for the application, determined what response to send back to a user when a user makes a browser request
 
- Aplicațiile Android sunt strâns legate de pattern-ul "Model-View-Controller". În cazul nostru am avut:
-Model - Clasa User
-View - Layout-ul Aplicației
-Control - Activitățile Aplicației
-
-
 
 Refactoring, Code Standards: pentru Refactoring: în [acest commit](https://github.com/CristianSimion5/mds-maps/commit/6e3ce7b4d5e83f28381d42f650cf65c11baab5d5) s-a creat o clasă de bază din care au fost extinse regiunile din București. Noua clasă a fost creată pentru că regiunile aveau mult cod comun. Pentru Code Standards am urmat [ghidul de la Google](https://google.github.io/styleguide/javaguide.html) (cu anumite modificări).
 Design Patterns: Aplicațiile Android sunt strâns legate de pattern-ul "Model-View-Controller". În cazul nostru am avut:
