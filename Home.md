@@ -12,11 +12,11 @@ Welcome to the FindAStudyBuddy wiki!
 
 **BUG REPORTING:** Bugs have been reported on the [issues page on GitHub](https://github.com/florea-alex/FindAStudyBuddy/issues) with the follow up solution as a comment. Completed/resolved bugs are now found on the [closed issues page](https://github.com/florea-alex/FindAStudyBuddy/issues?q=is%3Aissue+is%3Aclosed).
 
-**DESIGN PATTERNS:** The FindAStuddyBuddy WebApp uses a Entities-Models-Services-Controllers pattern.
-- Entities: represented dealing with the database, the tool that simplified mapping between objects in our software to the tables and columns of the relational database
-- Models: represented abstraction layer between the database and the services, the representation of the data being posted to the Controller, the data being worked on in a View
-- Services: contained all the interfaces and implementation, also the component that resided on a Web server and provided information and services to other network applications
-- Controllers: contained the flow control logic for the application, determined what response to send back to a user when a user makes a browser request
+**DESIGN PATTERNS:** The FindAStuddyBuddy WebApp uses an Entities-Models-Services-Controllers pattern.
+- **Entities:** represented dealing with the database, the tool that simplified mapping between objects in our software to the tables and columns of the relational database
+- **Models:** represented abstraction layer between the database and the services, the representation of the data being posted to the Controller, the data being worked on in a View
+- **Services:** contained all the interfaces and implementation, also the component that resided on a Web server and provided information and services to other network applications
+- **Controllers:** contained the flow control logic for the application, determined what response to send back to a user when a user makes a browser request
 
 
 Refactoring, Code Standards: pentru Refactoring: în [acest commit](https://github.com/CristianSimion5/mds-maps/commit/6e3ce7b4d5e83f28381d42f650cf65c11baab5d5) s-a creat o clasă de bază din care au fost extinse regiunile din București. Noua clasă a fost creată pentru că regiunile aveau mult cod comun. Pentru Code Standards am urmat [ghidul de la Google](https://google.github.io/styleguide/javaguide.html) (cu anumite modificări).
