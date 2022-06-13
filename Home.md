@@ -2,7 +2,7 @@ Welcome to the FindAStudyBuddy wiki!
 
 On this wiki page you can find all the steps we've followed for the software development process as per below.
 
-USER STORIES, BACKLOG CREATION: [User Stories](https://github.com/florea-alex/FindAStudyBuddy) which can be also found on the [backlog's Trello page](https://trello.com/b/l1iRcdnq/find-a-study-buddy-board) alongside the general tasks that needed implementation in the project.
+**USER STORIES, BACKLOG CREATION:** [User Stories](https://github.com/florea-alex/FindAStudyBuddy) which can be also found on the [backlog's Trello page](https://trello.com/b/l1iRcdnq/find-a-study-buddy-board) alongside the general tasks that needed implementation in the project.
 
 UML: [Photo]().
 
