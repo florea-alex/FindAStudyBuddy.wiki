@@ -6,7 +6,7 @@ Welcome to the FindAStudyBuddy wiki!
 
 **UML Use Case Diagram:**
 
-![UML Use Case Diagram](https://user-images.githubusercontent.com/77334927/173413349-f1bea367-03d5-40e0-b95e-cbdf9ab5ffb3.jpg)
+![UML Use Case Diagram](https://user-images.githubusercontent.com/77334927/173594325-b721925c-076a-4ae3-aed3-a3f0c880bc2f.jpg)
 
 
 **SOURCE CONTROL:** The full project can be found on the [GitHub](https://github.com/florea-alex/FindAStudyBuddy), and the branches can be seen on the main page - one for [frontend](https://github.com/florea-alex/FindAStudyBuddy/tree/frontend) and one for [backend](https://github.com/florea-alex/FindAStudyBuddy/tree/master) which were merged on the [main branch](https://github.com/florea-alex/FindAStudyBuddy/tree/main) in the last stages.
