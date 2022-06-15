@@ -11,7 +11,7 @@ Welcome to the FindAStudyBuddy wiki!
 
 **SOURCE CONTROL:** The full project can be found on the [GitHub](https://github.com/florea-alex/FindAStudyBuddy), and the branches can be seen on the main page - one for [frontend](https://github.com/florea-alex/FindAStudyBuddy/tree/frontend) and one for [backend](https://github.com/florea-alex/FindAStudyBuddy/tree/master) which were merged on the [main branch](https://github.com/florea-alex/FindAStudyBuddy/tree/main) in the last stages.
 
-unit tests
+**UNIT TESTS:** We ran unit tests on the backend of the application in order to ensure that each individual part is working well and as it's supposed to. These tests can be found [here](https://github.com/florea-alex/FindAStudyBuddy/tree/backend/ProiectMDS_Test).
 
 **BUILD TOOL USAGE:** For the frontend we have used [the package manager for JavaScript - npm](https://docs.npmjs.com/), as for the backend we have used [proprietary software framework developed by Microsoft - .net version 6](https://dotnet.microsoft.com/en-us/apps/aspnet).
 
