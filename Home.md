@@ -7,7 +7,7 @@ Welcome to the FindAStudyBuddy wiki!
 **UML Use Case Diagram:** The UML Diagram of FindAStudyBuddy WebApp can be found [here](https://github.com/florea-alex/FindAStudyBuddy/blob/main/uml.jpeg).
 
 
-**SOURCE CONTROL:** The full project can be found on the [GitHub](https://github.com/florea-alex/FindAStudyBuddy), and the branches can be seen on the main page - one for [frontend](https://github.com/florea-alex/FindAStudyBuddy/tree/frontend) and one for [backend](https://github.com/florea-alex/FindAStudyBuddy/tree/master) which were merged on the [main branch](https://github.com/florea-alex/FindAStudyBuddy/tree/main) in the last stages.
+**SOURCE CONTROL:** The full project can be found on the [GitHub](https://github.com/florea-alex/FindAStudyBuddy), and the branches can be seen on the main page - one for [frontend](https://github.com/florea-alex/FindAStudyBuddy/tree/frontend) and one for [backend](https://github.com/florea-alex/FindAStudyBuddy/tree/master).
 
 **UNIT TESTS:** We ran unit tests on the backend of the application in order to ensure that each individual part is working well and as it's supposed to. These tests can be found [here](https://github.com/florea-alex/FindAStudyBuddy/tree/backend/ProiectMDS_Test).
 
